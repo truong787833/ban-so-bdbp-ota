@@ -1,0 +1,7 @@
+{
+  "app": "Bắn Số BĐBP",
+  "version": "1.0.0",
+  "build": 1,
+  "apk_url": "https://github.com/truong787833/ban-so-bdbp-ota/releases/download/v1.0.0/BanSo_BDBP_v1.0.0.apk",
+  "notes": "Phiên bản đầu tiên v1.0.0: Bia số 4 chuẩn quân đội, chế độ Tập chay & Thực chiến ESP32 BLE, chẩn đoán lỗi bắn, lưu lịch sử offline + xuất CSV, cập nhật OTA tự động."
+}
